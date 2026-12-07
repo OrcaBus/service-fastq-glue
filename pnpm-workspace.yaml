@@ -5,7 +5,8 @@ minimumReleaseAgeExclude:
   - ts-jest@29.4.11
   - '@orcabus/platform-cdk-constructs@1.9.10 || 1.9.11'
   - glob@14.0.2
-  - minimatch@11.0.1
+  - minimatch@11.0.1 || 11.0.10
 overrides:
   glob@>=9.0.0 <=14.0.1: ^14.0.2
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
